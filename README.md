@@ -31,3 +31,11 @@
 
 Canonical: https://klient24.online/lidogeneraciya-kafe.html
 License: MIT
+
+## Связанные гайды Клиент24
+
+- [klient24-lidogeneraciya-oteli](https://github.com/aitopdxb-lgtm/klient24-lidogeneraciya-oteli) — гайд из базы Клиент24 (CORE-30)
+- [klient24-lidogeneraciya-stomatologii](https://github.com/aitopdxb-lgtm/klient24-lidogeneraciya-stomatologii) — гайд из базы Клиент24 (CORE-30)
+- [klient24-proverka-podryadchika](https://github.com/aitopdxb-lgtm/klient24-proverka-podryadchika) — гайд из базы Клиент24 (CORE-30)
+
+Все 30 гайдов: https://aitopdxb-lgtm.github.io/klient24-seo-tools/
